@@ -431,22 +431,7 @@ Contributions are welcome! Areas for improvement:
 - [ ] Add disease progression tracking
 - [ ] Implement active learning
 
-## 📝 Citation
 
-If you use this project in your research, please cite:
-
-```bibtex
-@software{plant_disease_detection,
-  title = {Plant Disease Detection System},
-  year = {2024},
-  author = {Your Name},
-  url = {https://github.com/yourusername/plant-disease-detection}
-}
-```
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🙏 Acknowledgments
 
@@ -455,13 +440,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Hugging Face Transformers
 - PyTorch Community
 
-## 📞 Support
-
-For questions or issues:
-- Open an issue on GitHub
-- Email: your.email@example.com
-- Documentation: [Link to docs]
-
----
-
-**Happy Detecting! 🌿🔬**
